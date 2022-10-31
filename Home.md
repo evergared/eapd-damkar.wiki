@@ -10,14 +10,11 @@ Pastikan:
 - composer terinstal
 
 buka terminal di vs code dan jalankan:
-npm install
-npm run dev
+_**npm install**_
+_**npm run dev**_
 
 jika error 
-../vendor/autoload.php not found,
-
+_**../vendor/autoload.php not found**_,
 lakukan update composer dengan perintah
-
-composer update --no-scripts
-
+_**composer update --no-scripts**_
 dan jalankan di terminal vs code
