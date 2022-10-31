@@ -14,7 +14,10 @@ npm install
 npm run dev
 
 jika error 
-../vendor/autoload.php not found
+../vendor/autoload.php not found,
+
 lakukan update composer dengan perintah
+
 composer update --no-scripts
-jalankan di terminal vs code
+
+dan jalankan di terminal vs code
