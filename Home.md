@@ -2,7 +2,7 @@ Note untuk menjalankan pertama kali
 
 Untuk copy/clone :
 Jalankan perintah di gitbash
-git clone http://github.com/evergared/eapd-damkar
+_**git clone http://github.com/evergared/eapd-damkar**_
 
 Pastikan:
 - php 8+
