@@ -10,7 +10,7 @@ Pastikan:
 - composer terinstal
 
 buka terminal di vs code dan jalankan:
-_**npm install**_
+_**npm install**_ lalu jalankan 
 _**npm run dev**_
 
 jika error 
@@ -26,3 +26,4 @@ cara menggunakannya, jalankan di terminal :
 _**php artisan migrate --seed**_
 
 artisan akan membuat database sesuai dengan nama yang telah diatur di file _**.env**_ dan mengisinya dengan data dummy.
+
