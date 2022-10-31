@@ -18,3 +18,11 @@ _**../vendor/autoload.php not found**_,
 lakukan update composer dengan perintah
 _**composer update --no-scripts**_
 dan jalankan di terminal vs code
+
+
+database migration lengkap dengan seeder nya telah disiapkan untuk tes aplikasi ini dengan data dummy,
+cara menggunakannya, jalankan di terminal : 
+
+_**php artisan migrate --seed**_
+
+artisan akan membuat database sesuai dengan nama yang telah diatur di file _**.env**_ dan mengisinya dengan data dummy.
