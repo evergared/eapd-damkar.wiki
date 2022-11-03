@@ -10,8 +10,9 @@ Pastikan:
 - composer terinstal
 
 buka terminal di vs code dan jalankan:
-_**npm install**_ lalu jalankan 
-_**npm run dev**_
+1. _**composer install**_
+2. _**npm install**_
+3. _**npm run dev**_
 
 jika error 
 _**../vendor/autoload.php not found**_,
