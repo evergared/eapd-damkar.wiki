@@ -31,8 +31,8 @@ aturan :
 Modal dapat juga dipanggil oleh form atau kolom sebagai fungsi tambahan. Akan tetapi kebanyakan modal bersifat standalone artinya tidak membantu komponen lain. Aturan dibawah berlaku jika modal dibuat sebagai file terpisah dari suatu halaman, artinya untuk modal yang dibuat sebagai file view. Pastikan aturan ini juga berlaku untuk id modal tersebut dan pastikan juga id modal tersebut diisi karena akan membantu pemanggilan modal tersebut.<br>
 aturan : 
 * standalone : `Modal[nama modal]`
-* membantu tabel : `Modal[nama modal]_Tabel[tabel yang dibantu]`
-* membantu kolom : `Modal[nama modal]_Kolom[kolom yang dibantu]_Tabel[asal kolom]`
+* membantu tabel : `ModalTabel[tabel yang dibantu]`
+* membantu kolom : `ModalKolom[kolom yang dibantu]_Tabel[asal kolom]`
 <br><br>contoh :
 * file komponen : 
 * * standalone : `ModalContohExample`
@@ -40,5 +40,5 @@ aturan :
 * * membantu kolom : `ModalContohExample_KolomContoh_TabelContohExample`
 * file view :
 * * standalone : `modal-contoh-example`
-* * membantu tabel : `modal-contoh-example_tabel-contoh-example`
-* * membantu kolom : `modal-contoh-example_kolom-contoh_tabel-contoh-example`
+* * membantu tabel : `modal-tabel-contoh-example`
+* * membantu kolom : `modal-kolom-contoh_tabel-contoh-example`
