@@ -36,8 +36,8 @@ aturan :
 <br><br>contoh :
 * file komponen : 
 * * standalone : `ModalContohExample`
-* * membantu tabel : `ModalContohExample_TabelContohExample`
-* * membantu kolom : `ModalContohExample_KolomContoh_TabelContohExample`
+* * membantu tabel : `ModalTabelContohExample`
+* * membantu kolom : `ModalKolomContoh_TabelContohExample`
 * file view :
 * * standalone : `modal-contoh-example`
 * * membantu tabel : `modal-tabel-contoh-example`
