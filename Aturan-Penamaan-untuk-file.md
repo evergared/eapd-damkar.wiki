@@ -22,23 +22,23 @@ contoh :
 Terkadang kita perlu membuat file view untuk tampilan yang akan disisipkan ke dalam datatable livewire sebagai kolom. Biasanya hanya dibutuhkan file view nya saja dan file komponen tidak digunakan sehingga tidak perlu dibuat menggunakan perintah `php artisan make:livewire`. Tetapi tidak menutup kemungkinan bahwa file komponen suatu saat akan digunakan sebagai kolom.<br>
 aturan : 
 * jika kolom ini dapat digunakan oleh banyak tabel : `Kolom[nama kolom]`
-* jika kolom ini hanya digunakan oleh satu tabel : `Kolom[nama kolom]_Tabel[nama tabel tempat kolom ini ditempati]`
+* jika kolom ini hanya digunakan oleh satu tabel : `Kolom[nama kolom]Tabel[nama tabel tempat kolom ini ditempati]`
 <br><br>contoh untuk file view nya :
 *  `kolom-contoh-example`
-*  `kolom-contoh_tabel-contoh-example`
+*  `kolom-contoh-tabel-contoh-example`
 
 ## Modal
 Modal dapat juga dipanggil oleh form atau kolom sebagai fungsi tambahan. Akan tetapi kebanyakan modal bersifat standalone artinya tidak membantu komponen lain. Aturan dibawah berlaku jika modal dibuat sebagai file terpisah dari suatu halaman, artinya untuk modal yang dibuat sebagai file view. Pastikan aturan ini juga berlaku untuk id modal tersebut dan pastikan juga id modal tersebut diisi karena akan membantu pemanggilan modal tersebut.<br>
 aturan : 
 * standalone : `Modal[nama modal]`
 * membantu tabel : `ModalTabel[tabel yang dibantu]`
-* membantu kolom : `ModalKolom[kolom yang dibantu]_Tabel[asal kolom]`
+* membantu kolom : `ModalKolom[kolom yang dibantu]Tabel[asal kolom]`
 <br><br>contoh :
 * file komponen : 
 * * standalone : `ModalContohExample`
 * * membantu tabel : `ModalTabelContohExample`
-* * membantu kolom : `ModalKolomContoh_TabelContohExample`
+* * membantu kolom : `ModalKolomContohTabelContohExample`
 * file view :
 * * standalone : `modal-contoh-example`
 * * membantu tabel : `modal-tabel-contoh-example`
-* * membantu kolom : `modal-kolom-contoh_tabel-contoh-example`
+* * membantu kolom : `modal-kolom-contoh-tabel-contoh-example`
